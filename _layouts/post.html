@@ -2,6 +2,19 @@
 layout: default
 ---
 {%- assign parts = content | split: "<!--IMGBREAK|" -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+
+
+
+  <body>
+  <div class = "wrappertwo">
+    {% include gallery.html limit=page.gallery_limit %}
+  
+   <script src="{{ '/assets/js/myscripts.js' | relative_url }}"></script>
+    <div class="wrapper">
+
+    <main class="post-content3" aria-label="Content">
 
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
   <header class="post-header">
@@ -46,3 +59,11 @@ layout: default
 {%- if site.disqus.shortname -%}
   {%- include disqus_comments.html -%}
 {%- endif -%}
+
+    </main>
+
+    </div>
+  </div>
+  </body>
+
+</html>
