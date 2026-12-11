@@ -298,7 +298,7 @@ table td {
 }
 
 .gallery img:nth-child(2) {
-  transform: rotate(2deg);
+  transform: rotate(4deg);
 }
 
 .gallery img:nth-child(3) {
@@ -306,7 +306,7 @@ table td {
 }
 
 .gallery img:nth-child(4) {
-  transform: rotate(5deg);
+  transform: rotate(3deg);
 }
 
 .gallery img:nth-child(5) {
