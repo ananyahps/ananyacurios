@@ -2,7 +2,7 @@
 layout: post
 title:  "summer reading pt2..."
 permalink: /summer-reading-2/
-
+gallery_limit: 2
 ---
 
 I find myself in this situation one again, where I promised that I might start reading moreand  I really haven't. Spooky season has come upon us and I have read not one book for non-academic purposes. How abhorrent! 

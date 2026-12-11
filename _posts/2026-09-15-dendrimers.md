@@ -2,7 +2,7 @@
 layout: post
 title:  "dendrimers"
 permalink: /dendrimers/
-
+gallery_limit: 4
 ---
 
 I spent two weeks of my summer banging by head against a table at least twice a day. In other words, I spent a lot of time writing chemistry code. Who knew that changing letters in strings could be so dang finnicky? I sure didn't.

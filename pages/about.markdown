@@ -2,6 +2,9 @@
 layout: aboutpics
 title: About
 permalink: /about/
+
+gallery_limit: 2
+
 ---
 
 Hi there! I'm [Ananya](https://www.linkedin.com/in/ananya-hariprasad/). I'm an aspiring scientist who's currently studying at Newton South High School. I'm a coder, an artist, and a debater, and you've stumbled upon my personal blog. 

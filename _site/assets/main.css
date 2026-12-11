@@ -294,15 +294,23 @@ table td {
 }
 
 .gallery img:nth-child(1) {
-  transform: rotate(-1deg);
+  transform: rotate(-6deg);
 }
 
 .gallery img:nth-child(2) {
-  transform: rotate(3deg);
+  transform: rotate(2deg);
 }
 
 .gallery img:nth-child(3) {
-  transform: rotate(-2deg);
+  transform: rotate(-1deg);
+}
+
+.gallery img:nth-child(4) {
+  transform: rotate(5deg);
+}
+
+.gallery img:nth-child(5) {
+  transform: rotate(-3deg);
 }
 
 .gallery img {
@@ -488,7 +496,7 @@ table td {
 
 .home-placeholder-row .home-placeholder {
   box-sizing: border-box;
-  min-height: 160px;
+  min-height: 80px;
 }
 
 .texts {

@@ -37,7 +37,7 @@
   flex-shrink: 0;
 }
 
-@for $i from 1 through 3 {
+@for $i from 1 through 5 {
   $rotation: random(6) * 1deg;
 
   .gallery img:nth-child(#{$i}) {
@@ -252,7 +252,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 
 .home-placeholder-row .home-placeholder {
   box-sizing: border-box;
-  min-height: 160px;
+  min-height: 80px;
 }
 
 

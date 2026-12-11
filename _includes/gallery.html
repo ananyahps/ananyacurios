@@ -1,7 +1,7 @@
-{% assign gallery_images = "galthree.png|galone.png|galtwo.png" | split: "|" %}
+{% assign gallery_images = "galthree.png|galone.png|galtwo.png|galfor.png|gal5.png|gal6.png" | split: "|" %}
 {% assign gallery_limit = include.limit | default: gallery_images.size %}
-<div class="gallery">
-  {% for image in gallery_images limit: gallery_limit %}
+<div class="gallery" id="shuffled-gallery" data-limit="{{ gallery_limit }}">
+  {% for image in gallery_images %}
     {% case image %}
       {% when "galthree.png" %}
         <img src="{{ '/assets/galthree.png' | relative_url }}" title="WOMEN IN STEM!!!" alt="WOMEN IN STEM ILLUSTRATION INSIDE VINTAGE POLAROID FRAME" loading="lazy">
@@ -9,6 +9,39 @@
         <img src="{{ '/assets/galone.png' | relative_url }}" alt="COLLAGE OF CHERRY BLOSSOM PAINTING, AND THE SINGER LAUFEY'S WORDMARK IN CURSIVE. ALL INSIDE VINTAGE POLAROID FRAME" loading="lazy">
       {% when "galtwo.png" %}
         <img src="{{ '/assets/galtwo.png' | relative_url }}" alt="ILLUSTRATION OF GIRL RUNNING IN GRASS, WITH WANDER OVERLAYED IN CURSIVE" loading="lazy">
-    {% endcase %}
+      {% when "galfor.png" %}
+        <img src="{{ '/assets/galfor.png' | relative_url }}" alt="Collage of Liana Flores Wordmark, a stamp outline in felt and some flowers">
+      {% when "gal5.png" %}
+        <img src="{{ '/assets/gal5.png' | relative_url }}" alt="grunge paper cutout sticker of cat with glasses">
+      {% when "gal6.png" %}
+        <img src="{{ '/assets/gal6.png' | relative_url }}" alt="some buttons">
+        {% endcase %}
   {% endfor %}
 </div>
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const gallery = document.getElementById("shuffled-gallery");
+    if (gallery) {
+      const images = Array.from(gallery.querySelectorAll("img"));
+      for (let i = images.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [images[i], images[j]] = [images[j], images[i]];
+      }
+
+      const requestedLimit = Number.parseInt(gallery.dataset.limit, 10);
+      const limit = Number.isNaN(requestedLimit)
+        ? images.length
+        : Math.max(0, Math.min(requestedLimit, images.length));
+
+      images.forEach((image, index) => {
+        if (index < limit) {
+          gallery.appendChild(image);
+        } else {
+          image.remove();
+        }
+      });
+    }
+  });
+</script>

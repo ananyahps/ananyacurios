@@ -56,7 +56,7 @@
   <div class = "wrappertwo">
     
 
-<div class="gallery">
+<div class="gallery" id="shuffled-gallery" data-limit="3">
   
     
         <img src="/ananyacurios/assets/galthree.png" title="WOMEN IN STEM!!!" alt="WOMEN IN STEM ILLUSTRATION INSIDE VINTAGE POLAROID FRAME" loading="lazy">
@@ -68,9 +68,48 @@
   
     
         <img src="/ananyacurios/assets/galtwo.png" alt="ILLUSTRATION OF GIRL RUNNING IN GRASS, WITH WANDER OVERLAYED IN CURSIVE" loading="lazy">
+      
+  
     
+        <img src="/ananyacurios/assets/galfor.png" alt="Collage of Liana Flores Wordmark, a stamp outline in felt and some flowers">
+      
+  
+    
+        <img src="/ananyacurios/assets/gal5.png" alt="grunge paper cutout sticker of cat with glasses">
+      
+  
+    
+        <img src="/ananyacurios/assets/gal6.png" alt="some buttons">
+        
   
 </div>
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const gallery = document.getElementById("shuffled-gallery");
+    if (gallery) {
+      const images = Array.from(gallery.querySelectorAll("img"));
+      for (let i = images.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [images[i], images[j]] = [images[j], images[i]];
+      }
+
+      const requestedLimit = Number.parseInt(gallery.dataset.limit, 10);
+      const limit = Number.isNaN(requestedLimit)
+        ? images.length
+        : Math.max(0, Math.min(requestedLimit, images.length));
+
+      images.forEach((image, index) => {
+        if (index < limit) {
+          gallery.appendChild(image);
+        } else {
+          image.remove();
+        }
+      });
+    }
+  });
+</script>
   
    <script src="/ananyacurios/assets/js/myscripts.js"></script>
     <div class="wrapper">
@@ -81,7 +120,12 @@
 
 <div class="home"><div class = "parent">
     <div class = "posts"><h2 class="post-list-heading">recent posts</h2>
-    <ul class="post-list"><li><span class="post-meta">Nov 16, 2026</span>
+    <ul class="post-list"><li><span class="post-meta">Dec 11, 2026</span>
+        <h3>
+          <a class="post-link" href="/ananyacurios/2026/12/11/artemis.html">
+            ananya&#39;s thoughts on artemis by andy weir
+          </a>
+        </h3></li><li><span class="post-meta">Nov 16, 2026</span>
         <h3>
           <a class="post-link" href="/ananyacurios/untitled/">
             untitled - a prose poem
@@ -90,11 +134,6 @@
         <h3>
           <a class="post-link" href="/ananyacurios/summer-reading-2/">
             summer reading pt2...
-          </a>
-        </h3></li><li><span class="post-meta">Oct 28, 2026</span>
-        <h3>
-          <a class="post-link" href="/ananyacurios/writing/">
-            writing - a poem
           </a>
         </h3></li></ul></div>
     <div class = "text">
@@ -135,8 +174,8 @@
 </div>
 
 <div class="parent home-placeholder-row" aria-hidden="true">
-  <div class="texts home-placeholder"></div>
-  <div class="postss home-placeholder"></div>
+  <div class="texts home-placeholder"> playing now: mukkala mukkabala </div>
+  <div class="postss home-placeholder"> reading now: babel by r.f. kuang</div>
 
 
 </div>

@@ -67,7 +67,7 @@
   <div class = "wrappertwo">
     
 
-<div class="gallery">
+<div class="gallery" id="shuffled-gallery" data-limit="4">
   
     
         <img src="/ananyacurios/assets/galthree.png" title="WOMEN IN STEM!!!" alt="WOMEN IN STEM ILLUSTRATION INSIDE VINTAGE POLAROID FRAME" loading="lazy">
@@ -79,9 +79,48 @@
   
     
         <img src="/ananyacurios/assets/galtwo.png" alt="ILLUSTRATION OF GIRL RUNNING IN GRASS, WITH WANDER OVERLAYED IN CURSIVE" loading="lazy">
+      
+  
     
+        <img src="/ananyacurios/assets/galfor.png" alt="Collage of Liana Flores Wordmark, a stamp outline in felt and some flowers">
+      
+  
+    
+        <img src="/ananyacurios/assets/gal5.png" alt="grunge paper cutout sticker of cat with glasses">
+      
+  
+    
+        <img src="/ananyacurios/assets/gal6.png" alt="some buttons">
+        
   
 </div>
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const gallery = document.getElementById("shuffled-gallery");
+    if (gallery) {
+      const images = Array.from(gallery.querySelectorAll("img"));
+      for (let i = images.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [images[i], images[j]] = [images[j], images[i]];
+      }
+
+      const requestedLimit = Number.parseInt(gallery.dataset.limit, 10);
+      const limit = Number.isNaN(requestedLimit)
+        ? images.length
+        : Math.max(0, Math.min(requestedLimit, images.length));
+
+      images.forEach((image, index) => {
+        if (index < limit) {
+          gallery.appendChild(image);
+        } else {
+          image.remove();
+        }
+      });
+    }
+  });
+</script>
   
    <script src="/ananyacurios/assets/js/myscripts.js"></script>
     <div class="wrapper">
