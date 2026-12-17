@@ -1,4 +1,4 @@
-{% assign gallery_images = "galthree.png|galone.png|galtwo.png|galfor.png|gal5.png|gal6.png" | split: "|" %}
+{% assign gallery_images = "galthree.png|galone.png|galtwo.png|galfor.png|gal5.png|gal6.png|gallery7.png" | split: "|" %}
 {% assign gallery_limit = include.limit | default: gallery_images.size %}
 <div class="gallery" id="shuffled-gallery" data-limit="{{ gallery_limit }}">
   {% for image in gallery_images %}
@@ -15,6 +15,8 @@
         <img src="{{ '/assets/gal5.png' | relative_url }}" alt="grunge paper cutout sticker of cat with glasses">
       {% when "gal6.png" %}
         <img src="{{ '/assets/gal6.png' | relative_url }}" alt="some buttons">
+      {% when "gallery7.png" %}
+        <img src="{{ '/assets/gallery7.png' | relative_url }}" alt="a screen print bird and butterfly">
         {% endcase %}
   {% endfor %}
 </div>

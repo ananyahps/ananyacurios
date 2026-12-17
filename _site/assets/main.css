@@ -294,23 +294,23 @@ table td {
 }
 
 .gallery img:nth-child(1) {
-  transform: rotate(-2deg);
+  transform: rotate(-1deg);
 }
 
 .gallery img:nth-child(2) {
-  transform: rotate(4deg);
+  transform: rotate(1deg);
 }
 
 .gallery img:nth-child(3) {
-  transform: rotate(-3deg);
+  transform: rotate(-2deg);
 }
 
 .gallery img:nth-child(4) {
-  transform: rotate(3deg);
+  transform: rotate(5deg);
 }
 
 .gallery img:nth-child(5) {
-  transform: rotate(-4deg);
+  transform: rotate(-6deg);
 }
 
 .gallery img {
@@ -532,7 +532,7 @@ table td {
 
 .postss {
   border-radius: 15px;
-  flex: 1;
+  flex: 2;
   margin: 5px 2% 5px 5px;
   border-style: dotted;
   border-color: white;
@@ -542,7 +542,7 @@ table td {
 
 .text {
   border-radius: 15px;
-  flex: 3;
+  flex: 2;
   background-color: rgba(188, 165, 119, 0.5137254902);
   border-style: dotted;
   border-color: white;
