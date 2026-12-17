@@ -294,23 +294,23 @@ table td {
 }
 
 .gallery img:nth-child(1) {
-  transform: rotate(-4deg);
+  transform: rotate(-2deg);
 }
 
 .gallery img:nth-child(2) {
-  transform: rotate(6deg);
+  transform: rotate(4deg);
 }
 
 .gallery img:nth-child(3) {
-  transform: rotate(-6deg);
+  transform: rotate(-3deg);
 }
 
 .gallery img:nth-child(4) {
-  transform: rotate(5deg);
+  transform: rotate(3deg);
 }
 
 .gallery img:nth-child(5) {
-  transform: rotate(-5deg);
+  transform: rotate(-4deg);
 }
 
 .gallery img {
@@ -370,6 +370,27 @@ table td {
   max-width: 100%;
 }
 
+.post-text-boxes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 2%;
+}
+
+.post-text-box {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 15px;
+  border: 4px dotted white;
+  border-radius: 20px;
+  background-color: rgba(188, 165, 119, 0.5137254902);
+}
+
+@media screen and (max-width: 800px) {
+  .post-text-boxes {
+    grid-template-columns: 1fr;
+  }
+}
 .glow {
   text-shadow: rgba(255, 255, 255, 0.8784313725) 0 0 3px, #a3c401 0 0 3px, #ffffff 0 0 3px, #ffffff 0 0 10px;
 }

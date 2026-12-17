@@ -34,26 +34,31 @@ layout: default
     {{ parts[0] }}
   </div>
 </article>
-
 {%- for part in parts offset: 1 -%}
-{%- assign pieces = part | split: "-->" -%}
-{%- assign meta = pieces[0] | split: "|" -%}
-{%- assign img_list = meta[0] | split: ";;" -%}
+  {%- assign pieces = part | split: "-->" -%}
+  {%- assign meta = pieces[0] | split: "|" -%}
 
-<div class="image-wrapper">
-  {%- for img_src in img_list -%}
-    <img src="{{ img_src | relative_url }}" alt="{{ meta[3] }}" style="width: {{ meta[1] }}; height: auto;">
-  {%- endfor -%}
-  {%- if meta[2] != "" -%}
-  <p class="image-caption">{{ meta[2] }}</p>
+{%- if meta[0] and meta[0] != empty -%}
+    {%- assign img_list = meta[0] | split: ";;" -%}
+
+    <div class="image-wrapper">
+      {%- for img_src in img_list -%}
+        <img src="{{ img_src | relative_url }}"
+             alt="{{ meta[3] }}"
+             style="width: {{ meta[1] }}; height: auto;">
+      {%- endfor -%}
+
+      {%- if meta[2] != blank -%}
+        <p class="image-caption">{{ meta[2] }}</p>
+      {%- endif -%}
+    </div>
   {%- endif -%}
-</div>
 
-<article class="post h-entry">
-  <div class="post-content e-content" itemprop="articleBody">
-    {{ pieces[1] }}
-  </div>
-</article>
+  <article class="post h-entry">
+    <div class="post-content e-content" itemprop="articleBody">
+      {{ pieces[1] }}
+    </div>
+  </article>
 {%- endfor -%}
 
 {%- if site.disqus.shortname -%}

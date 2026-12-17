@@ -112,6 +112,28 @@
   max-width: 100%;
 }
 
+.post-text-boxes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 2%;
+}
+
+.post-text-box {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 15px;
+  border: 4px dotted white;
+  border-radius: 20px;
+  background-color: #bca57783;
+}
+
+@include media-query($on-laptop) {
+  .post-text-boxes {
+    grid-template-columns: 1fr;
+  }
+}
+
 .glow{
 text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 }
