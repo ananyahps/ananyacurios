@@ -285,6 +285,12 @@ table td {
   align-items: flex-start;
 }
 
+.wrappertwos {
+  display: flex;
+  align-items: flex-start;
+  margin-left: 2%;
+}
+
 .gallery {
   display: none;
   flex-direction: column;
@@ -294,11 +300,11 @@ table td {
 }
 
 .gallery img:nth-child(1) {
-  transform: rotate(-1deg);
+  transform: rotate(-6deg);
 }
 
 .gallery img:nth-child(2) {
-  transform: rotate(1deg);
+  transform: rotate(4deg);
 }
 
 .gallery img:nth-child(3) {
@@ -306,11 +312,11 @@ table td {
 }
 
 .gallery img:nth-child(4) {
-  transform: rotate(5deg);
+  transform: rotate(6deg);
 }
 
 .gallery img:nth-child(5) {
-  transform: rotate(-6deg);
+  transform: rotate(-5deg);
 }
 
 .gallery img {

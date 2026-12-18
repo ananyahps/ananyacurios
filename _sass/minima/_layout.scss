@@ -28,7 +28,11 @@
   display: flex;
   align-items: flex-start;
 }
-
+.wrappertwos {
+  display: flex;
+  align-items: flex-start;
+  margin-left: 2%;
+}
 .gallery {
   display: none;
   flex-direction: column;
