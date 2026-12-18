@@ -12,6 +12,9 @@
   background-color: #9f8b60;
   // Positioning context for the mobile navigation icon
   position: relative;
+  background-image: url("/ananyacurios/assets/fabric.png");
+  background-repeat: repeat;
+  background-blend-mode: multiply;
 }
 
 
@@ -41,8 +44,8 @@
   flex-shrink: 0;
 }
 
-@for $i from 1 through 5 {
-  $rotation: random(6) * 1deg;
+@for $i from 1 through 7 {
+  $rotation: random(7) * 1deg;
 
   .gallery img:nth-child(#{$i}) {
     @if $i % 2 == 0 {
@@ -300,6 +303,9 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
   border-style:dotted;
   border-color: white;
   background-color: #bca577;
+  background-image: url("/ananyacurios/assets/fabric.png");
+  background-repeat: repeat;
+  background-blend-mode: multiply;
   padding:15px;
 }
 
@@ -320,6 +326,10 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
   border-style:dotted;
   border-color: white;
   background-color: #bca577;
+
+  background-image: url("/ananyacurios/assets/fabric.png");
+  background-repeat: repeat;
+  background-blend-mode: multiply;
   padding:15px;
 }
 
@@ -422,7 +432,8 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 
 .post-meta {
   font-size: $small-font-size;
-  color: $grey-color;
+  color:#3d3525;
+;
 }
 
 .post-link {
