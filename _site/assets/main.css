@@ -267,6 +267,7 @@ table td {
 .site-header {
   border-radius: 30px;
   margin: 2%;
+  filter: drop-shadow(0px 12px 18px rgba(32, 22, 12, 0.511));
   border: 5px dotted white;
   min-height: 55.95px;
   background-color: #9f8b60;
@@ -303,7 +304,7 @@ table td {
 }
 
 .gallery img:nth-child(1) {
-  transform: rotate(-4deg);
+  transform: rotate(-2deg);
 }
 
 .gallery img:nth-child(2) {
@@ -311,23 +312,23 @@ table td {
 }
 
 .gallery img:nth-child(3) {
-  transform: rotate(-5deg);
+  transform: rotate(-2deg);
 }
 
 .gallery img:nth-child(4) {
-  transform: rotate(7deg);
+  transform: rotate(6deg);
 }
 
 .gallery img:nth-child(5) {
-  transform: rotate(-5deg);
+  transform: rotate(-7deg);
 }
 
 .gallery img:nth-child(6) {
-  transform: rotate(4deg);
+  transform: rotate(6deg);
 }
 
 .gallery img:nth-child(7) {
-  transform: rotate(-4deg);
+  transform: rotate(-5deg);
 }
 
 .gallery img {
@@ -829,6 +830,31 @@ html {
   scrollbar-width: wide;
 }
 
+@media (max-width: 768px) {
+  .parent {
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .postss {
+    background-color: rgba(188, 165, 119, 0.5137254902);
+    border-style: dotted;
+    border-color: white;
+    background-image: none;
+  }
+  .texts {
+    background-color: #bca577;
+    background-image: url("/ananyacurios/assets/fabric.png");
+    background-repeat: repeat;
+    background-blend-mode: multiply;
+  }
+  .wrappertwos {
+    margin-left: 0;
+  }
+  .post h-entry {
+    margin: 0;
+    padding: 0;
+  }
+}
 /**
  * Syntax highlighting styles
  */

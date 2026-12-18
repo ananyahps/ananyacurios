@@ -6,7 +6,7 @@
 .site-header {
   border-radius: 30px;
   margin: 2%;
-
+  filter: drop-shadow(0px 12px 18px rgba(32, 22, 12, 0.511));
   border: 5px dotted white;
   min-height: $spacing-unit * 1.865;
   background-color: #9f8b60;
@@ -294,6 +294,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
   border-style:dotted;
   border-color: white;
   padding:15px;
+
 }
 
 .postss {
@@ -318,6 +319,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
   margin: 5px 2% 5px 5px;
   padding:15px;
 }
+
 
 .posts {
   border-radius: 15px;
@@ -593,4 +595,33 @@ article{
 html {
   scrollbar-color: #bfc5a1 #dfe5d1;
   scrollbar-width: wide;
+}
+
+@media (max-width: 768px) {
+  .parent {
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .postss{
+      background-color: #bca57783;
+  border-style:dotted;
+  border-color: white;
+  background-image: none;
+
+  }
+  .texts {
+  background-color: #bca577;
+  background-image: url("/ananyacurios/assets/fabric.png");
+  background-repeat: repeat;
+  background-blend-mode: multiply;
+  }
+
+  .wrappertwos {
+    margin-left: 0;
+  }
+
+  .post h-entry {
+    margin: 0;
+    padding: 0;
+  }
 }
