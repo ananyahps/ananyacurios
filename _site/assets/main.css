@@ -304,31 +304,31 @@ table td {
 }
 
 .gallery img:nth-child(1) {
-  transform: rotate(-2deg);
-}
-
-.gallery img:nth-child(2) {
-  transform: rotate(4deg);
-}
-
-.gallery img:nth-child(3) {
-  transform: rotate(-2deg);
-}
-
-.gallery img:nth-child(4) {
-  transform: rotate(6deg);
-}
-
-.gallery img:nth-child(5) {
   transform: rotate(-7deg);
 }
 
+.gallery img:nth-child(2) {
+  transform: rotate(3deg);
+}
+
+.gallery img:nth-child(3) {
+  transform: rotate(-6deg);
+}
+
+.gallery img:nth-child(4) {
+  transform: rotate(3deg);
+}
+
+.gallery img:nth-child(5) {
+  transform: rotate(-4deg);
+}
+
 .gallery img:nth-child(6) {
-  transform: rotate(6deg);
+  transform: rotate(1deg);
 }
 
 .gallery img:nth-child(7) {
-  transform: rotate(-5deg);
+  transform: rotate(-6deg);
 }
 
 .gallery img {
@@ -542,6 +542,9 @@ table td {
   border-radius: 15px;
   flex: 3;
   margin: 5px 2px 5px 2%;
+  background-image: url("/ananyacurios/assets/clean-textile.png");
+  background-repeat: repeat;
+  background-blend-mode: lighten;
   background-color: rgba(188, 165, 119, 0.5137254902);
   border-style: dotted;
   border-color: white;
@@ -564,17 +567,20 @@ table td {
 .text {
   border-radius: 15px;
   flex: 2;
+  background-image: url("/ananyacurios/assets/clean-textile.png");
+  background-repeat: repeat;
+  background-blend-mode: lighten;
   background-color: rgba(188, 165, 119, 0.5137254902);
   border-style: dotted;
   border-color: white;
-  margin: 5px 2% 5px 5px;
+  margin: 2% 2% 5px 5px;
   padding: 15px;
 }
 
 .posts {
   border-radius: 15px;
   flex: 1;
-  margin: 5px 2px 5px 2%;
+  margin: 2% 5px 5px 2%;
   border-style: dotted;
   border-color: white;
   background-color: #bca577;
@@ -688,7 +694,7 @@ table td {
 
 .post-page-header {
   margin-bottom: 30px;
-  margin: 2%;
+  margin: 2% 2% 5px 2%;
   display: flex;
   padding: 10px 10px 10px 10px;
   border-radius: 20px;
@@ -715,7 +721,7 @@ table td {
 }
 
 article {
-  margin: 2%;
+  margin: 5px 2% 5px 2%;
   padding: 10px 10px 10px 10px;
   border-radius: 20px;
   border-style: dotted;
@@ -724,6 +730,9 @@ article {
   background-color: rgba(188, 165, 119, 0.5137254902);
   padding: 15px;
   position: relative;
+  background-image: url("/ananyacurios/assets/clean-textile.png");
+  background-repeat: repeat;
+  background-blend-mode: lighten;
 }
 
 .post-content {
@@ -755,7 +764,6 @@ article {
 }
 
 .post-content2 {
-  margin-bottom: 30px;
   margin: 2%;
   padding: 10px 10px 10px 10px;
   border-radius: 20px;
@@ -765,7 +773,6 @@ article {
   background-color: rgba(188, 165, 119, 0.5137254902);
   padding: 15px;
   position: relative;
-  margin-bottom: 30px;
 }
 .post-content2 h2 {
   font-size: 32px;
@@ -802,6 +809,9 @@ article {
   border-color: white;
   margin: 5px 2% 5px 2%;
   padding: 10px;
+  background-image: url("/ananyacurios/assets/cream-paper.png");
+  background-repeat: repeat;
+  background-blend-mode: multiply;
 }
 
 .vinyl {
@@ -851,7 +861,7 @@ html {
     margin-left: 0;
   }
   .post h-entry {
-    margin: 0;
+    margin: 2%;
     padding: 0;
   }
 }

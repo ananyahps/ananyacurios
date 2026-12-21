@@ -289,7 +289,9 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
   border-radius: 15px;
   flex: 3;
   margin: 5px 2px 5px 2%;
-
+  background-image: url("/ananyacurios/assets/clean-textile.png");
+  background-repeat: repeat;
+  background-blend-mode: lighten;
   background-color: #bca57783;
   border-style:dotted;
   border-color: white;
@@ -313,10 +315,13 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 .text {
   border-radius: 15px;
   flex: 2;
+  background-image: url("/ananyacurios/assets/clean-textile.png");
+  background-repeat: repeat;
+  background-blend-mode: lighten;
   background-color: #bca57783;
   border-style:dotted;
   border-color: white;
-  margin: 5px 2% 5px 5px;
+  margin: 2% 2% 5px 5px;
   padding:15px;
 }
 
@@ -324,7 +329,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 .posts {
   border-radius: 15px;
   flex: 1;
-  margin: 5px 2px 5px 2%;
+  margin: 2% 5px 5px 2%;
   border-style:dotted;
   border-color: white;
   background-color: #bca577;
@@ -454,7 +459,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 
 .post-page-header {
   margin-bottom: $spacing-unit;
-  margin: 2%;
+  margin: 2% 2% 5px 2%;
   display: flex;
   padding: 10px 10px 10px 10px;
   border-radius: 20px;
@@ -478,7 +483,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 }
 
 article{
-  margin: 2%;
+  margin: 5px 2% 5px 2%;
   padding: 10px 10px 10px 10px;
   border-radius: 20px;
   border-style: dotted;
@@ -487,6 +492,9 @@ article{
   background-color: #bca57783;
   padding: 15px;
   position: relative;
+  background-image: url("/ananyacurios/assets/clean-textile.png");
+  background-repeat: repeat;
+  background-blend-mode: lighten;
 }
 
 .post-content {
@@ -519,8 +527,7 @@ article{
 }
 
 .post-content2 {
-  margin-bottom: $spacing-unit;
-    margin: 2%;
+  margin: 2%;
   padding: 10px 10px 10px 10px;
   border-radius: 20px;
   border-style: dotted;
@@ -529,7 +536,6 @@ article{
   background-color: #bca57783;
   padding: 15px;
   position: relative;
-  margin-bottom: $spacing-unit;
 
 
   h2 {
@@ -568,6 +574,9 @@ article{
   border-color: white;
   margin: 5px 2% 5px 2%;
   padding:10px;
+  background-image: url("/ananyacurios/assets/cream-paper.png");
+  background-repeat: repeat;
+  background-blend-mode: multiply;
 }
 
 .vinyl {
@@ -621,7 +630,8 @@ html {
   }
 
   .post h-entry {
-    margin: 0;
+    margin: 2%;
+
     padding: 0;
   }
 }

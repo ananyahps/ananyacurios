@@ -25,8 +25,25 @@
     {%- include google-analytics.html -%}
   {%- endif -%}
   <style>
-    @view-transition {
-      navigation: auto;
-    }
+@view-transition {
+  navigation: auto;
+}
+
+/* Keep the old page visible underneath so white doesn't bleed through */
+::view-transition-old(root) {
+  animation: none;
+  opacity: 1;
+}
+
+/* Fade the new page in directly on top of the old page */
+::view-transition-new(root) {
+  animation: 0.4s ease-in-out both fade-in;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
   </style>
 </head>
