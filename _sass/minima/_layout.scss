@@ -71,7 +71,7 @@
   flex: 1;
   min-width: 0;
   padding-left: 10px;
-  padding-right: 10px;
+  padding-right: 0px;
   max-width: none;   // <-- add this
   width: 95%;       // <-- and this
 }
@@ -284,6 +284,9 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
   min-height: 80px;
 }
 
+.STUFF {
+  margin: 5px 2% 19.219px 5px;
+}
 
 .texts {
   border-radius: 15px;
@@ -302,7 +305,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 .postss {
   border-radius: 15px;
   flex: 2;
-  margin: 5px 2% 5px 5px;
+  margin: 5px 24.302px 5px 5px;
   border-style:dotted;
   border-color: white;
   background-color: #bca577;
@@ -321,7 +324,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
   background-color: #bca57783;
   border-style:dotted;
   border-color: white;
-  margin: 2% 2% 5px 5px;
+  margin: 2% 24.302px 5px 5px;
   padding:15px;
 }
 
@@ -483,7 +486,7 @@ text-shadow: #ffffffe0 0 0 3px,#a3c401 0 0 3px,#ffffff 0 0 3px,#ffffff 0 0 10px;
 }
 
 article{
-  margin: 5px 2% 5px 2%;
+  margin: 5px 0px 5px 2%;
   padding: 10px 10px 10px 10px;
   border-radius: 20px;
   border-style: dotted;
@@ -572,7 +575,7 @@ article{
   background-color: #bca57783;
   border-style:dotted;
   border-color: white;
-  margin: 5px 2% 5px 2%;
+  margin: 5px 24.302px 5px 2%;
   padding:10px;
   background-image: url("/ananyacurios/assets/cream-paper.png");
   background-repeat: repeat;
@@ -630,8 +633,12 @@ html {
   }
 
   .post h-entry {
-    margin: 2%;
+    margin: 5px, 0px, 5px, 2%;
 
     padding: 0;
   }
+}
+
+.post {
+  margin: 2%;
 }
